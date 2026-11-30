@@ -1,22 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "gomod": {
-    "packageRules": [
-      {
-        "matchBaseBranches": ["/^foreman-.*$/", "/^SATELLITE-.*$/"],
-        "description": "Disable gomod manager on foreman/satellite branches. This is needed to override default mintmaker config.",
-        "matchManagers": ["gomod"],
-        "enabled": false
-      },
-      {
-        "matchBaseBranches": ["/^foreman-.*$/", "/^SATELLITE-.*$/"],
-        "description": "Enable security alerts for go dependencies on foreman/satellite branches.",
-        "matchManagers": ["gomod"],
-        "matchJsonata": ["$exists(isVulnerabilityAlert) and isVulnerabilityAlert = true"],
-        "enabled": true
-      }
-    ]
-  },
   "baseBranchPatterns": ["master", "main", "/^foreman-.*$/", "/^SATELLITE-.*$/"],
   "packageRules": [
     {
@@ -103,6 +86,13 @@
       "description": "Enable high/critical security alerts for application dependencies on foreman/satellite branches.",
       "matchManagers": ["!tekton", "!dockerfile", "!rpm-lockfile"],
       "matchJsonata": ["$exists(isVulnerabilityAlert) and isVulnerabilityAlert = true and vulnerabilitySeverity in ['UNKNOWN', 'CRITICAL', 'HIGH']"],
+      "enabled": true
+    },
+    {
+      "matchBaseBranches": ["/^foreman-.*$/", "/^SATELLITE-.*$/"],
+      "description": "Enable security alerts for go dependencies on foreman/satellite branches.",
+      "matchManagers": ["gomod"],
+      "matchJsonata": ["$exists(isVulnerabilityAlert) and isVulnerabilityAlert = true"],
       "enabled": true
     }
   ]
