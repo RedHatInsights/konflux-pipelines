@@ -51,7 +51,8 @@ For annotation references, update the file URL and use Pipeline name
 ### Optional Playwright E2E tests
 
 The `enable-e2e-tests` parameter defaults to `"true"`, preserving the existing
-behavior for consumers that omit it. Set it to `"false"` to skip the E2E task.
+behavior for consumers that omit it. The E2E task is skipped only when this
+parameter is exactly `"false"`; other values leave the E2E task enabled.
 The `e2e-tests-script` and `run-app-command` parameters are still required, so
 consumers that skip E2E should pass empty strings for both.
 
