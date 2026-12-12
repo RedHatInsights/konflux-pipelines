@@ -192,7 +192,7 @@ spec:
       - name: name
         value: init
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.3@sha256:63a1e7c6828eea5c691fc3dc198a046aa576cc47ab2486d012cf52e8f1e345b3
+        value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:9abd14a09b1dc5e08a7e7377837b34d8b7562a8ce11900bdd057ab052f0f0707
       - name: kind
         value: task
       resolver: bundles
@@ -209,7 +209,7 @@ spec:
       - name: name
         value: git-clone
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-git-clone:0.2.6@sha256:e975480fbcbdc8fa414ca79adefad06a20e7f626ff030b84c2654ba68ab4fcf4
+        value: quay.io/konflux-ci/tekton-catalog/task-git-clone:0.2.7@sha256:ee223daa8f915d932d95edbd3aed2dc46707854606256884c8e3ea18cce42d74
       - name: kind
         value: task
       resolver: bundles
@@ -231,7 +231,7 @@ spec:
       - name: name
         value: prefetch-dependencies
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.12.1@sha256:b688fab7632e30a1a51250452e900adc123e5cb1d545d397bc12ccb13c0a4cfe
+        value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.12.2@sha256:b043842fde09ad18e75ac47179ae502d6a36fb85c290ab4ced6d9b5cbcf8a448
       - name: kind
         value: task
       resolver: bundles
@@ -294,7 +294,7 @@ spec:
       - name: name
         value: buildah
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-buildah:0.16.0@sha256:c75db06d37b9954344c62fb1f76b34639cae495673696789de0d480867005522
+        value: quay.io/konflux-ci/tekton-catalog/task-buildah:0.16.3@sha256:eabf7d29b583372e8f6f6cac6070523dffdfd811d8408be67b6b1cd458a5162b
       - name: kind
         value: task
       resolver: bundles
@@ -319,7 +319,7 @@ spec:
       - name: name
         value: build-image-index
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:201f1561b7af5e8d6ca7053e68ef35ec59c0741d5eadebdebe9f717e609f0103
+        value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:467656288ee333fe7ebbcc89bc533c93efaa335cb0d3d400f47cb2423cbfdfa8
       - name: kind
         value: task
       resolver: bundles
@@ -336,7 +336,7 @@ spec:
       - name: name
         value: source-build
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.4.0@sha256:997da6298f423a0013fe4ca6828b406c7f3a9084196be6131c1bd7c1b2d41cda
+        value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.4.1@sha256:2480bfc4e59132efb4dfa6dc056349f3030314f165697cc583d09def1aead023
       - name: kind
         value: task
       resolver: bundles
@@ -383,7 +383,7 @@ spec:
       - name: name
         value: roxctl-scan
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-roxctl-scan:0.2@sha256:35ac967f28a43abf819139a01e4dd9938a4fb73141d5fa9315535b6a223b9590
+        value: quay.io/konflux-ci/tekton-catalog/task-roxctl-scan:0.2.1@sha256:6b900b7e61ee6b0ec95a172a839ec43c4937c00d02dc3e7799257ede7808df4b
       - name: kind
         value: task
       resolver: bundles
@@ -403,7 +403,7 @@ spec:
       - name: name
         value: ecosystem-cert-preflight-checks
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-ecosystem-cert-preflight-checks:0.2@sha256:864f90a93eaeca2cdd9811ade4378e48bf053594e7a515b73712e71696966aea
+        value: quay.io/konflux-ci/tekton-catalog/task-ecosystem-cert-preflight-checks:0.2@sha256:3665dc3e578f40e63b6e822f81e3e5b1804dea6626db022384d2cf2ebe04e0c4
       - name: kind
         value: task
       resolver: bundles
@@ -427,7 +427,7 @@ spec:
       - name: name
         value: sast-snyk-check
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-sast-snyk-check:0.5.1@sha256:7909d2fe59e3e789d007a56fd37c18c7c4b48ec3d1489187b44448f19967cbbe
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-snyk-check:0.5.2@sha256:63f6839d0b6edf107898b2265f8d992d85e184f8b2a5e3762d14686e218bd5b1
       - name: kind
         value: task
       resolver: bundles
@@ -543,7 +543,7 @@ spec:
       - name: name
         value: sast-shell-check
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check:0.1.2@sha256:c3e92626552242746007ef0e5a7f760aca4d933a08ca06c6584456e24e1384cf
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check:0.1.3@sha256:e406b2611927d141112e4851df78ac13b41f88306abeb3af092d3b101ec3bc80
       - name: kind
         value: task
       resolver: bundles
@@ -570,7 +570,7 @@ spec:
       - name: name
         value: sast-unicode-check
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check:0.4.2@sha256:0909fdad70dbb3be004d45baca692741134efd508e645cddb410b542ad0a0ff3
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check:0.4.4@sha256:d1872718ae357a93ee635eaf15bd7960ee342518406f1d7b20577b8f8e0dc394
       - name: kind
         value: task
       resolver: bundles
@@ -595,7 +595,7 @@ spec:
       - name: name
         value: apply-tags
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:4595b65bdbf6ad8a3c56da81b59f0ab70ac16728f85e500fd38f1e8d8cb8702f
+        value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:fa7efc0ef145ed572c0dc8e844d4ea8ff44ea0b368917abd9f712a525e5a0994
       - name: kind
         value: task
       resolver: bundles
@@ -616,7 +616,7 @@ spec:
       - name: name
         value: push-dockerfile
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-push-dockerfile:0.3.1@sha256:b384cef352ba5ce34e05743604368edcb6130500d243d20effe2686882142008
+        value: quay.io/konflux-ci/tekton-catalog/task-push-dockerfile:0.3.2@sha256:f73758b94cb848c96bb4ddac6df17d31a92d99d7ff7c5ee146bda20172788034
       - name: kind
         value: task
       resolver: bundles
@@ -636,7 +636,7 @@ spec:
       - name: name
         value: rpms-signature-scan
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-rpms-signature-scan:0.2.2@sha256:7517569288cd82d461bd48236089a8682bc2b9a61645302dadaad50960c8c966
+        value: quay.io/konflux-ci/tekton-catalog/task-rpms-signature-scan:0.2.2@sha256:3979bf9b11b672a89b21b542ad50401596d36a544c466ca8fb261cc88b298cc7
       - name: kind
         value: task
       resolver: bundles
@@ -661,7 +661,7 @@ spec:
       - name: name
         value: git-clone-oci-ta
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-git-clone-oci-ta:0.2.6@sha256:979cd15f84793cc5175f3b56f56caceb1ecd2bc600edf99a182d524c60ff38ec
+        value: quay.io/konflux-ci/tekton-catalog/task-git-clone-oci-ta:0.2.7@sha256:4b36f4454b7cdae3b3cac9da873a2b295f0b578eab4d9c67ac2bdf83c9f21e9c
       - name: kind
         value: task
       resolver: bundles
@@ -1041,6 +1041,31 @@ spec:
             #!/bin/bash
             # Execute the e2e tests script with secrets available as env vars
             $(params.e2e-tests-script)
+  - name: sast-crypto-scan
+    taskRef:
+      resolver: bundles
+      params:
+      - name: kind
+        value: task
+      - name: name
+        value: sast-crypto-scan
+      - name: bundle
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-crypto-scan:0.4.0@sha256:ded6cd3aac6df2dd0d24486db67e37edfb5fa9870a73730d4b30d601d9f5870d
+    params:
+    - name: image-digest
+      value: $(tasks.build-image-index.results.IMAGE_DIGEST)
+    - name: image-url
+      value: $(tasks.build-image-index.results.IMAGE_URL)
+    runAfter:
+    - build-image-index
+    when:
+    - input: $(params.skip-checks)
+      operator: in
+      values:
+      - "false"
+    workspaces:
+    - name: workspace
+      workspace: workspace
   workspaces:
   - name: workspace
   - name: git-auth
