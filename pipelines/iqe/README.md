@@ -154,7 +154,7 @@ apiVersion: appstudio.redhat.com/v1alpha1
 kind: ImageRepository
 metadata:
   annotations:
-    image-controller.appstudio.redhat.com/update-component-image: true
+    image-controller.appstudio.redhat.com/update-component-image: 'true'
   name: <plugin>
   namespace: insights-management-tenant
   labels:
@@ -184,8 +184,12 @@ spec:
       value: 'true'
   application: iqe-plugins
   contexts:
-    - description: Execute for all Snapshot types
-      name: application
+    # component_<plugin> matches both push and pull_request Snapshots
+    # (see Konflux docs: testing/integration/choosing-contexts), so each
+    # plugin gets its own Enterprise Contract gate that only runs for
+    # its own builds.
+    - description: Component Testing
+      name: component_<plugin>
   resolverRef:
     params:
       - name: url
